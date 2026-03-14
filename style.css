@@ -1,0 +1,41 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    margin:0;
+    padding:30px;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.shape-container{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:40px;
+    max-width:900px;
+    margin:auto;
+}
+
+.shape-card{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.shape-card img{
+    width:120px;
+    height:120px;
+    object-fit:contain;
+}
+
+.shape-label{
+    margin-top:10px;
+    font-weight:500;
+    color:#444;
+}
+
+
